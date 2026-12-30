@@ -1,0 +1,156 @@
+@import url("https://fonts.googleapis.com/css2?family=Lexend:wght@512&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+
+.card .logoDananAndPegad {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+
+.card .logoDananAndPegad .danantara {
+  width: 6rem;
+}
+
+.card .logoDananAndPegad .pegadaian {
+  width: 10rem;
+}
+
+.card .cplahat {
+  border-radius: 999px;
+  background-color: #35b448;
+  align-self: center;
+  padding: 0 14%;
+  margin-bottom: 1rem;
+}
+
+.card .cplahat h1 {
+  font-family: "Noto Sans", sans-serif;
+  font-weight: 700;
+  font-size: 1.5rem;
+  text-align: center;
+  color: white;
+}
+
+.card .judulPesan {
+  font-family: "Noto Sans", sans-serif;
+  font-size: 2.2rem;
+  text-align: center;
+  color: #335f5b;
+  margin-bottom: 1.5rem;
+}
+
+.kasir .card .angkaInfo,
+.penaksir .card .angkaInfo {
+  font-family: "Lexend", sans-serif;
+  align-self: center;
+  width: 86%;
+  border: 3.5px solid #edc913;
+  display: flex;
+  box-sizing: border-box;
+  justify-content: center;
+  align-items: center;
+  border-radius: 40px;
+  margin-bottom: 0.9rem;
+}
+
+.kasir .card .angkaInfo h1,
+.penaksir .card .angkaInfo h1 {
+  font-size: 12rem;
+  letter-spacing: 5px;
+  color: #2e2e2e;
+}
+
+.card .keterangan {
+  font-family: "Noto Sans", sans-serif;
+  font-size: 2.2rem;
+  text-align: center;
+  color: #335f5b;
+  font-weight: 900;
+  letter-spacing: 6px;
+  margin-bottom: 0.8rem;
+  transform: scaleY(1.6);
+}
+
+.card .pesan {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  font-family: "Noto Sans", sans-serif;
+  text-align: center;
+  font-weight: 600;
+  color: #335f5b;
+  margin-bottom: 2.5rem;
+}
+
+.card .pesan .log {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card .pesan .log img {
+  width: 4.5rem;
+  height: 100%;
+}
+
+.card .pesanTambahan {
+  display: flex;
+  flex-direction: column;
+}
+
+.card .pesanTambahan p {
+  font-family: "Noto Sans", sans-serif;
+  font-size: 0.6rem;
+  font-weight: 900;
+  color: #335f5b;
+}
+
+.card .pesanTambahan p:nth-child(1) {
+  margin-bottom: 0.1rem;
+}
+
+.card .pesanTambahan .imageTelpon {
+  display: flex;
+  position: relative;
+  margin-bottom: 0.2rem;
+}
+
+.card .pesanTambahan .imageTelpon h1 {
+  color: #335f5b;
+  padding-left: calc(1.2rem / 2);
+  padding-right: 0.3rem;
+  border: 2px solid #335f5b;
+  border-radius: 8px;
+
+  font-family: "Noto Sans", sans-serif;
+  font-size: 1.4rem;
+  letter-spacing: -1px;
+}
+
+.card .pesanTambahan .imageTelpon .svg {
+  width: 1.2rem;
+  height: 1.2rem;
+  box-sizing: border-box;
+  padding: 0.15rem;
+  position: absolute;
+  border-radius: 50%;
+  background-color: rgb(255, 255, 255);
+  border: 2px solid #335f5b;
+  top: 50%;
+  transform: translateY(-50%);
+  left: calc(-1.2rem / 2);
+}
+
+.card .pesanTambahan .imageTelpon .svg svg {
+  width: 70%;
+  height: 70%;
+  stroke: #335f5b;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.card .pesanTambahan p:nth-child(4) {
+  font-weight: 500;
+}

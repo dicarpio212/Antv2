@@ -1,0 +1,206 @@
+.galeri .card .logoGaleri {
+  width: 15rem;
+  align-self: center;
+  margin-bottom: 2rem;
+}
+
+.galeri .card h1 {
+  align-self: center;
+  font-weight: 400;
+  font-size: 2rem;
+}
+
+.galeri .card h1:nth-child(3) {
+  font-size: 2.7rem;
+  font-family: "Noto Sans", sans-serif;
+  line-height: 2.3rem;
+  letter-spacing: -2px;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+.galeri .card .angkaInfo {
+  background-color: #9c641f;
+  align-self: center;
+  border: none;
+  display: flex;
+  flex-direction: column-reverse;
+  border-radius: 12px;
+  padding: 1.5rem 3rem;
+  margin-bottom: 1.2rem;
+}
+
+.galeri .card .angkaInfo h1 {
+  color: white;
+}
+
+.galeri .card .angkaInfo h1:nth-child(2) {
+  font-family: "Noto Sans", sans-serif;
+  font-size: 2rem;
+}
+
+.galeri .card .angkaInfo h1:nth-child(1) {
+  font-family: "Lexend", sans-serif;
+  letter-spacing: 4px;
+  font-size: 8.5rem;
+  font-weight: 700;
+}
+
+.galeri .card .tempat {
+  font-family: "Noto Sans", sans-serif;
+  font-weight: 700;
+  margin-bottom: 1.6rem;
+}
+
+.galeri .card .footer {
+  /* border: 1px solid red; */
+  display: flex;
+}
+
+.galeri .card .decorKiri,
+.galeri .card .decorKanan {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.galeri .card .decorKiri .download {
+  margin-left: 2rem;
+  display: grid;
+  grid-template-columns: 1.5rem 3rem 3rem;
+  grid-template-rows: 0.5rem 1rem;
+  grid-template-areas: "gambar download download" "gambar googlePlay appleStore";
+  gap: 0.3rem;
+  margin-bottom: 2rem;
+}
+
+.galeri .card .decorKiri .download img {
+  width: 100%;
+  height: 100%;
+}
+
+.galeri .card .decorKiri .download .galeri24logo {
+  grid-area: gambar;
+  border-radius: 4px;
+}
+
+.galeri .card .decorKiri .download p {
+  font-family: "Noto Sans", sans-serif;
+  font-weight: 700;
+  font-size: 0.5rem;
+  grid-area: download;
+  align-self: center;
+}
+
+.galeri .card .decorKiri .download .playstore {
+  grid-area: googlePlay;
+}
+
+.galeri .card .decorKiri .download .appstore {
+  grid-area: appleStore;
+  border-radius: 4px;
+}
+
+.galeri .card .decorKiri .logoshopping {
+  display: flex;
+  margin-left: 2rem;
+  gap: 0.4rem;
+}
+
+.galeri .card .decorKiri .logoshopping img {
+  width: 1rem;
+  height: 1rem;
+}
+
+.galeri .card .decorKanan {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1.5rem 1fr;
+  grid-template-areas: "teks1 teks2" "contact1 contact2";
+  gap: 0.3rem;
+  margin-bottom: 2rem;
+}
+
+.galeri .card .decorKanan p:nth-child(1) {
+  font-family: "Noto Sans", sans-serif;
+  font-weight: 700;
+  font-size: 0.5rem;
+  grid-area: teks1;
+}
+.galeri .card .decorKanan p:nth-child(2) {
+  grid-area: teks2;
+  font-family: "Noto Sans", sans-serif;
+  font-weight: 700;
+  font-size: 0.5rem;
+}
+
+.galeri .card .decorKanan div:nth-child(3) {
+  grid-area: contact1;
+  display: grid;
+  grid-template-columns: 1rem 1fr;
+  grid-template-rows: 1fr 1rem 1rem;
+  grid-template-areas: "teks teks" "contactwhat what" "contactcall call";
+  align-items: center;
+  gap: 0.2rem;
+}
+
+.galeri .card .decorKanan div:nth-child(3) p {
+  font-family: "Noto Sans", sans-serif;
+  font-weight: 700;
+  font-size: 0.5rem;
+}
+
+.galeri .card .decorKanan div:nth-child(3) img {
+  width: 100%;
+  height: 100%;
+}
+
+.galeri .card .decorKanan div:nth-child(3) p:nth-child(1) {
+  grid-area: teks;
+}
+.galeri .card .decorKanan div:nth-child(3) p:nth-child(2) {
+  grid-area: what;
+}
+.galeri .card .decorKanan div:nth-child(3) p:nth-child(3) {
+  grid-area: call;
+}
+.galeri .card .decorKanan div:nth-child(3) img:nth-child(4) {
+  grid-area: contactwhat;
+}
+.galeri .card .decorKanan div:nth-child(3) img:nth-child(5) {
+  grid-area: contactcall;
+}
+
+.galeri .card .decorKanan div:nth-child(4) {
+  display: grid;
+  grid-template-columns: 1rem 1fr;
+  grid-template-rows: 1fr 1rem 1rem;
+  grid-template-areas: "teks teks" "kete kete" "gambar call";
+  align-items: center;
+  gap: 0.2rem;
+  grid-area: contact2;
+}
+
+.galeri .card .decorKanan div:nth-child(4) p {
+  font-family: "Noto Sans", sans-serif;
+  font-weight: 700;
+  font-size: 0.5rem;
+}
+
+.galeri .card .decorKanan div:nth-child(4) img {
+  width: 100%;
+  height: 100%;
+}
+
+.galeri .card .decorKanan div:nth-child(4) p:nth-child(1) {
+  grid-area: teks;
+}
+.galeri .card .decorKanan div:nth-child(4) p:nth-child(2) {
+  grid-area: kete;
+}
+.galeri .card .decorKanan div:nth-child(4) p:nth-child(3) {
+  grid-area: call;
+}
+.galeri .card .decorKanan div:nth-child(4) img:nth-child(4) {
+  grid-area: gambar;
+}
