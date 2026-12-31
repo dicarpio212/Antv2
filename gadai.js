@@ -50,6 +50,26 @@ async function ambilNomor() {
 
 ambilNomor();
 
+const daftarSuara = {
+  kasir: [],
+  penaksir: [],
+  galeri: [],
+};
+
+// Load seluruh audio
+for (let kolom of Object.keys(daftarSuara)) {
+  for (let i = 1; i <= 100; i++) {
+    daftarSuara[kolom].push(
+      new Howl({
+        src: [`suara/${kolom}_suara${i}.mp3`],
+        preload: true,
+      }),
+    );
+  }
+}
+
+console.log(daftarSuara);
+
 // Dengarkan perubahan database
 const channelNomor = db
   .channel("perubahan-nomor-antrian")
@@ -62,7 +82,8 @@ const channelNomor = db
       filter: "id=eq.1",
     },
     (payload) => {
-      Howler.unload();
+      Howler.stop();
+
       const dataBaru = payload.new;
       const dataLama = payload.old;
 
@@ -73,9 +94,7 @@ const channelNomor = db
 
       for (let i in baru) {
         if (baru[i] !== lama[i]) {
-          new Howl({
-            src: [`suara/${namaKolom[i]}_suara${baru[i]}.mp3`],
-          }).play();
+          daftarSuara[namaKolom[i]][baru[i] - 1]?.play();
         }
       }
 
