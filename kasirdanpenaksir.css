@@ -1,5 +1,11 @@
 @import url("https://fonts.googleapis.com/css2?family=Lexend:wght@512&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap");
 
+.kasir .card,
+.penaksir .card {
+  gap: 1rem;
+  padding: 1.5rem 1.1rem;
+}
+
 .card .logoDananAndPegad {
   display: flex;
   justify-content: space-between;
@@ -18,7 +24,7 @@
   border-radius: 999px;
   background-color: #35b448;
   align-self: center;
-  padding: 0 14%;
+  padding: 0.8% 14%;
   margin-bottom: 1rem;
 }
 
@@ -32,7 +38,7 @@
 
 .card .judulPesan {
   font-family: "Noto Sans", sans-serif;
-  font-size: 2.2rem;
+  font-size: 2.5rem;
   text-align: center;
   color: #335f5b;
   margin-bottom: 1.5rem;
@@ -61,7 +67,7 @@
 
 .card .keterangan {
   font-family: "Noto Sans", sans-serif;
-  font-size: 2.2rem;
+  font-size: 2.6rem;
   text-align: center;
   color: #335f5b;
   font-weight: 900;
@@ -153,4 +159,24 @@
 
 .card .pesanTambahan p:nth-child(4) {
   font-weight: 500;
+}
+
+@media (max-height: 730px) {
+  .kasir .card,
+  .penaksir .card {
+    gap: 0;
+    padding: 0.9rem 1.1rem;
+  }
+
+  .card .cplahat {
+    padding: 0 14%;
+  }
+
+  .card .judulPesan {
+    font-size: 2.2rem;
+  }
+
+  .card .keterangan {
+    font-size: 2.2rem;
+  }
 }

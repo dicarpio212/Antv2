@@ -1,5 +1,9 @@
+.galeri .card {
+  padding: 1.5rem 1.1rem;
+}
+
 .galeri .card .logoGaleri {
-  width: 15rem;
+  width: 18rem;
   align-self: center;
   margin-bottom: 2rem;
 }
@@ -7,16 +11,16 @@
 .galeri .card h1 {
   align-self: center;
   font-weight: 400;
-  font-size: 2rem;
+  font-size: 2.2rem;
 }
 
 .galeri .card h1:nth-child(3) {
-  font-size: 2.7rem;
+  font-size: 3rem;
   font-family: "Noto Sans", sans-serif;
   line-height: 2.3rem;
   letter-spacing: -2px;
   font-weight: 700;
-  margin-bottom: 1.5rem;
+  margin-bottom: 2rem;
 }
 
 .galeri .card .angkaInfo {
@@ -26,17 +30,18 @@
   display: flex;
   flex-direction: column-reverse;
   border-radius: 12px;
-  padding: 1.5rem 3rem;
-  margin-bottom: 1.2rem;
+  padding: 2.5rem 3rem;
+  margin-bottom: 1.7rem;
 }
 
 .galeri .card .angkaInfo h1 {
   color: white;
+  font-size: 2rem;
 }
 
 .galeri .card .angkaInfo h1:nth-child(2) {
   font-family: "Noto Sans", sans-serif;
-  font-size: 2rem;
+  font-size: 2.5rem;
 }
 
 .galeri .card .angkaInfo h1:nth-child(1) {
@@ -49,7 +54,8 @@
 .galeri .card .tempat {
   font-family: "Noto Sans", sans-serif;
   font-weight: 700;
-  margin-bottom: 1.6rem;
+  margin-bottom: 2.6rem;
+  font-size: 2.5rem;
 }
 
 .galeri .card .footer {
@@ -203,4 +209,43 @@
 }
 .galeri .card .decorKanan div:nth-child(4) img:nth-child(4) {
   grid-area: gambar;
+}
+
+@media (max-height: 730px) {
+  .galeri .card {
+    padding: 0.9rem 1.1rem;
+  }
+
+  .galeri .card .logoGaleri {
+    width: 15rem;
+  }
+
+  .galeri .card h1 {
+    font-size: 2rem;
+  }
+
+  .galeri .card h1:nth-child(3) {
+    font-size: 2.7rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .galeri .card .angkaInfo {
+    margin-bottom: 1.2rem;
+  }
+
+  .galeri .card .angkaInfo {
+    padding: 1.5rem 3rem;
+  }
+
+  .galeri .card .angkaInfo h1 {
+    font-size: 2rem;
+  }
+
+  .galeri .card .angkaInfo h1:nth-child(2) {
+    font-size: 2rem;
+  }
+  .galeri .card .tempat {
+    margin-bottom: 1.6rem;
+    font-size: 2rem;
+  }
 }
