@@ -74,7 +74,7 @@ const channelNomor = db
       for (let i in baru) {
         if (baru[i] !== lama[i]) {
           new Howl({
-            src: [`${namaKolom[i]}/suara${baru[i]}.mp3`],
+            src: [`suara/${namaKolom[i]}_suara${baru[i]}.mp3`],
           }).play();
         }
       }
@@ -93,14 +93,3 @@ const channelNomor = db
   .subscribe((status) => {
     console.log("Status Realtime:", status);
   });
-
-document.querySelector("#tesSuara").addEventListener("click", () => {
-  const suara = new Howl({
-    src: ["kasir/suara1.mp3"],
-    html5: true,
-    onloaderror: (id, error) => console.log("LOAD ERROR:", error),
-    onplayerror: (id, error) => console.log("PLAY ERROR:", error),
-  });
-
-  suara.play();
-});
